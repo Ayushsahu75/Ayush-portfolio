@@ -1,17 +1,44 @@
-# My Portfolio Wesbite - Overview 🚀
+# Ayush Sahu – Portfolio Website 🚀
 
-This repository contains the open source version of my porfolio website.
-Do check it out!
+This repository contains the source code for my personal portfolio website.
+It showcases my projects, technical skills, and development work.
 
-## Instructions 🛠️
+The portfolio includes interactive UI elements and 3D components built using modern web technologies.
 
-I have modified the gsap club plugins with the trial plugins, but with the trial plugin you cannot host it🔴. So for Club plugins, Check out here: https://gsap.com/docs/v3/Installation/
+## 🔧 Tech Stack
 
-**Techstack** - React, TypeScript, GSAP, ThreeJS, WebGL, HTML, Css, JavaScript
+* React
+* TypeScript
+* Three.js
+* GSAP
+* WebGL
+* HTML5
+* CSS3
+* JavaScript
 
-![Portfolio-Preview](public/images/preview.png)
+## ✨ Features
 
-## License
+* Interactive 3D character using Three.js
+* Smooth animations powered by GSAP
+* Responsive design for different devices
+* Modern UI with animated sections
 
-This project is open source and available under the [MIT License](LICENSE).
-"# Ayush-portfolio" 
+## 📂 Project Purpose
+
+The goal of this portfolio is to present my development work and experiments with modern frontend technologies, especially **3D web graphics and animations**.
+
+## 🚀 Getting Started
+
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/Ayushsahu75/Ayush-portfolio.git
+cd Ayush-portfolio
+npm install
+npm run dev
+```
+
+## 📜 License
+
+This project is open source and available under the MIT License.
+
